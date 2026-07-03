@@ -17,5 +17,3 @@ Most of my production work lives in private company repositories, so the activit
 I'm currently open to fully remote Data Engineer opportunities.
 
 Outside work, I'm learning Japanese, building small tools for everyday life, and writing and recording my own music on guitar and bass.
-
-[LinkedIn](https://linkedin.com/in/umberto-tammaro)
