@@ -10,7 +10,7 @@ Previously at **kpk**, where I worked on:
 - Batch and event-driven pipelines on GCP
 - Internal APIs, data-quality checks, observability, and alerting
 
-**Core stack:** Python · SQL · PostgreSQL · BigQuery · GCP · Airflow/Composer · Docker · TypeScript
+**Core stack:** Python · SQL · PostgreSQL · BigQuery · GCP · Airflow/Composer
 
 Most of my production work lives in private company repositories, so the activity visible here represents only a small part of my professional work.
 
